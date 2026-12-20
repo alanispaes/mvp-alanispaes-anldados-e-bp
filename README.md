@@ -51,8 +51,6 @@ As 14 células de código foram executadas em ordem, em um kernel Jupyter com Py
 - [Abrir a versão publicada no Colab](https://colab.research.google.com/github/alanispaes/mvp-alanispaes-anldados-e-bp/blob/main/MVP_Seoul_Bike_Sharing.ipynb)
 - [Dados na fonte original (UCI)](https://archive.ics.uci.edu/dataset/560/seoul+bike+sharing+demand)
 
-Para usar esta revisão, envie o notebook deste ZIP ao Colab ou atualize os arquivos no repositório. Os endereços do GitHub e do Colab acima são os informados no projeto e dependem da publicação e das permissões do repositório. O carregamento dos dados usa a UCI e funciona independentemente desses links. Antes da entrega, confira o acesso aos links e as regras da disciplina sobre a escolha da base. Se houver exigência de edição compartilhada, salve uma cópia no Google Drive e configure as permissões solicitadas.
-
 ## Fonte dos dados
 
 Easwaramoorthy, S. (2020). *Seoul Bike Sharing Demand* [Dataset]. UCI Machine Learning Repository. [DOI 10.24432/C5F62R](https://doi.org/10.24432/C5F62R). Licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Os detalhes estão em `DATASET.md`.
